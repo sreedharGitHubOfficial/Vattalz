@@ -28,12 +28,10 @@ export function HeroShowcase() {
             priority
             sizes="(max-width: 1024px) 100vw, 52vw"
           />
-          <span className="zoom-hint">Inspect Lineup +</span>
         </button>
 
         <div className="hero-frame-bar">
           <span className="mono-pill">CRISPY · CRUNCHY · AUTHENTIC</span>
-          <span className="mono-muted">04 × 40G TINS</span>
         </div>
       </div>
 
