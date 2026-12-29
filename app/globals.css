@@ -145,26 +145,36 @@ a {
 }
 
 .brand-parent {
-  font-family: var(--font-mono), monospace;
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-logo), cursive, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: #ffffff;
-  font-weight: 600;
+  line-height: 1;
 }
 
 .brand-divider {
   width: 1px;
-  height: 1.05rem;
+  height: 1.25rem;
   background: var(--line-navy-strong);
 }
 
 .brand-main {
-  font-family: var(--font-display), sans-serif;
-  font-size: 1.05rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  color: #fff;
+  font-family: var(--font-logo), cursive, sans-serif;
+  font-size: 1.65rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.brand-main .bolt-z {
+  color: var(--yellow);
+  font-size: 1.15em;
+  margin-left: 0.02em;
 }
 
 .site-nav {
