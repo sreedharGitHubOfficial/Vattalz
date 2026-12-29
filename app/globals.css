@@ -1858,10 +1858,21 @@ a {
 }
 
 .footer-left strong {
-  font-family: var(--font-display), sans-serif;
-  font-size: 0.92rem;
-  letter-spacing: -0.02em;
-  color: #fff;
+  font-family: var(--font-logo), cursive, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.footer-left strong .bolt-z {
+  font-family: var(--font-logo), cursive, sans-serif;
+  font-size: 1.15em;
+  color: var(--yellow);
+  text-transform: none;
+  letter-spacing: -0.01em;
+  margin-left: 0.02em;
 }
 
 .footer-left span,

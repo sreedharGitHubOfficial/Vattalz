@@ -213,7 +213,7 @@ export function FlavorStage() {
               <strong>Contains {active.allergens.join(", ")}</strong>
             </div>
             <a className="dossier-link" href={`#dossier-${active.id}`}>
-              Full dossier ↓
+              More info ↓
             </a>
           </div>
         </div>
